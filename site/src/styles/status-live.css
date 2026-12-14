@@ -40,7 +40,8 @@
     white-space: nowrap;
   }
   @media (max-width: 640px) {
-    .lv-inline-link {
+    .lv-inline-link,
+    .section-head > a {
       display: inline-flex;
       align-items: center;
       min-height: 44px;
@@ -356,9 +357,9 @@
   }
   @media (max-width: 640px) {
     .lv-list a {
-      display: inline-block;
-      padding: 11px 0;
-      margin: -11px 0;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
     }
   }
 
@@ -446,9 +447,9 @@
   }
   @media (max-width: 640px) {
     .lv-kind-top a {
-      display: inline-block;
-      padding: 11px 0;
-      margin: -11px 0;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
     }
   }
 }
